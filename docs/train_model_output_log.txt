@@ -1,0 +1,210 @@
+Датасет загружен: data/processed/train_vectors.json. Длина: 22284
+
+Метаданные сохранены в: models/lstm_meta.json
+
+Окна построены.
+X-shape: (10951, 384)
+Y-shape: (10951, 384, 4)
+
+Epoch 1/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 171s 291ms/step - effect1_loss: 1.2872 - effect2_loss: 0.9084 - loss: 6.4937 - note1_loss: 2.8798 - note2_loss: 1.4183 - learning_rate: 5.0000e-04
+Epoch 2/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 290ms/step - effect1_loss: 1.1761 - effect2_loss: 0.7306 - loss: 4.9994 - note1_loss: 2.1930 - note2_loss: 0.8998 - learning_rate: 5.0000e-04
+Epoch 3/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 292ms/step - effect1_loss: 1.0989 - effect2_loss: 0.6541 - loss: 4.2993 - note1_loss: 1.8159 - note2_loss: 0.7304 - learning_rate: 5.0000e-04
+Epoch 4/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 143s 295ms/step - effect1_loss: 1.0334 - effect2_loss: 0.5963 - loss: 3.7766 - note1_loss: 1.5350 - note2_loss: 0.6119 - learning_rate: 5.0000e-04
+Epoch 5/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.9965 - effect2_loss: 0.5659 - loss: 3.5057 - note1_loss: 1.3844 - note2_loss: 0.5588 - learning_rate: 5.0000e-04
+Epoch 6/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 290ms/step - effect1_loss: 0.9621 - effect2_loss: 0.5284 - loss: 3.2052 - note1_loss: 1.2202 - note2_loss: 0.4945 - learning_rate: 5.0000e-04
+Epoch 7/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.9388 - effect2_loss: 0.5119 - loss: 3.0506 - note1_loss: 1.1365 - note2_loss: 0.4633 - learning_rate: 5.0000e-04
+Epoch 8/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.9172 - effect2_loss: 0.4885 - loss: 2.8757 - note1_loss: 1.0419 - note2_loss: 0.4280 - learning_rate: 5.0000e-04
+Epoch 9/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 141s 288ms/step - effect1_loss: 0.9072 - effect2_loss: 0.4866 - loss: 2.8212 - note1_loss: 1.0080 - note2_loss: 0.4194 - learning_rate: 5.0000e-04
+Epoch 10/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8963 - effect2_loss: 0.4720 - loss: 2.7094 - note1_loss: 0.9475 - note2_loss: 0.3937 - learning_rate: 5.0000e-04
+Epoch 11/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 287ms/step - effect1_loss: 0.8855 - effect2_loss: 0.4648 - loss: 2.6443 - note1_loss: 0.9100 - note2_loss: 0.3840 - learning_rate: 5.0000e-04
+Epoch 12/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8788 - effect2_loss: 0.4600 - loss: 2.6091 - note1_loss: 0.8908 - note2_loss: 0.3796 - learning_rate: 5.0000e-04
+Epoch 13/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 98s 287ms/step - effect1_loss: 0.8891 - effect2_loss: 0.4622 - loss: 2.6640 - note1_loss: 0.9292 - note2_loss: 0.3835 - learning_rate: 5.0000e-04
+Epoch 14/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.8780 - effect2_loss: 0.4610 - loss: 2.5989 - note1_loss: 0.8850 - note2_loss: 0.3749 - learning_rate: 5.0000e-04
+Epoch 15/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8618 - effect2_loss: 0.4472 - loss: 2.4868 - note1_loss: 0.8231 - note2_loss: 0.3547 - learning_rate: 5.0000e-04
+Epoch 16/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8594 - effect2_loss: 0.4384 - loss: 2.4582 - note1_loss: 0.8158 - note2_loss: 0.3446 - learning_rate: 5.0000e-04
+Epoch 17/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8606 - effect2_loss: 0.4459 - loss: 2.4931 - note1_loss: 0.8326 - note2_loss: 0.3541 - learning_rate: 5.0000e-04
+Epoch 18/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 142s 290ms/step - effect1_loss: 0.8743 - effect2_loss: 0.4571 - loss: 2.5741 - note1_loss: 0.8744 - note2_loss: 0.3684 - learning_rate: 5.0000e-04
+Epoch 19/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8548 - effect2_loss: 0.4448 - loss: 2.4652 - note1_loss: 0.8126 - note2_loss: 0.3530 - learning_rate: 5.0000e-04
+Epoch 20/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8457 - effect2_loss: 0.4373 - loss: 2.4019 - note1_loss: 0.7776 - note2_loss: 0.3413 - learning_rate: 5.0000e-04
+Epoch 21/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8500 - effect2_loss: 0.4344 - loss: 2.4111 - note1_loss: 0.7872 - note2_loss: 0.3396 - learning_rate: 5.0000e-04
+Epoch 22/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 290ms/step - effect1_loss: 0.8395 - effect2_loss: 0.4303 - loss: 2.3445 - note1_loss: 0.7455 - note2_loss: 0.3292 - learning_rate: 5.0000e-04
+Epoch 23/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 287ms/step - effect1_loss: 0.8609 - effect2_loss: 0.4479 - loss: 2.5229 - note1_loss: 0.8514 - note2_loss: 0.3627 - learning_rate: 5.0000e-04
+Epoch 24/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 98s 287ms/step - effect1_loss: 0.9239 - effect2_loss: 0.4916 - loss: 2.9551 - note1_loss: 1.0936 - note2_loss: 0.4460 - learning_rate: 5.0000e-04
+Epoch 25/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 144s 294ms/step - effect1_loss: 0.8874 - effect2_loss: 0.4648 - loss: 2.6770 - note1_loss: 0.9347 - note2_loss: 0.3901 - learning_rate: 5.0000e-04
+Epoch 26/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 148s 311ms/step - effect1_loss: 0.8691 - effect2_loss: 0.4501 - loss: 2.5444 - note1_loss: 0.8599 - note2_loss: 0.3653 - learning_rate: 5.0000e-04
+Epoch 27/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 103s 300ms/step - effect1_loss: 0.8615 - effect2_loss: 0.4447 - loss: 2.5000 - note1_loss: 0.8372 - note2_loss: 0.3565 - learning_rate: 5.0000e-04
+Epoch 28/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 136s 284ms/step - effect1_loss: 0.8552 - effect2_loss: 0.4380 - loss: 2.4424 - note1_loss: 0.8049 - note2_loss: 0.3444 - learning_rate: 5.0000e-04
+Epoch 29/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 98s 285ms/step - effect1_loss: 0.8442 - effect2_loss: 0.4223 - loss: 2.3480 - note1_loss: 0.7578 - note2_loss: 0.3237 - learning_rate: 2.5000e-04
+Epoch 30/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 98s 285ms/step - effect1_loss: 0.8396 - effect2_loss: 0.4225 - loss: 2.3294 - note1_loss: 0.7453 - note2_loss: 0.3220 - learning_rate: 2.5000e-04
+Epoch 31/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 287ms/step - effect1_loss: 0.8346 - effect2_loss: 0.4242 - loss: 2.3083 - note1_loss: 0.7285 - note2_loss: 0.3211 - learning_rate: 2.5000e-04
+Epoch 32/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8286 - effect2_loss: 0.4168 - loss: 2.2609 - note1_loss: 0.7084 - note2_loss: 0.3070 - learning_rate: 2.5000e-04
+Epoch 33/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 141s 286ms/step - effect1_loss: 0.8320 - effect2_loss: 0.4142 - loss: 2.2769 - note1_loss: 0.7209 - note2_loss: 0.3098 - learning_rate: 2.5000e-04
+Epoch 34/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8306 - effect2_loss: 0.4190 - loss: 2.2886 - note1_loss: 0.7237 - note2_loss: 0.3153 - learning_rate: 2.5000e-04
+Epoch 35/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 287ms/step - effect1_loss: 0.8315 - effect2_loss: 0.4216 - loss: 2.2998 - note1_loss: 0.7297 - note2_loss: 0.3170 - learning_rate: 2.5000e-04
+Epoch 36/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 287ms/step - effect1_loss: 0.8240 - effect2_loss: 0.4065 - loss: 2.2229 - note1_loss: 0.6933 - note2_loss: 0.2991 - learning_rate: 2.5000e-04
+Epoch 37/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8216 - effect2_loss: 0.4088 - loss: 2.2191 - note1_loss: 0.6892 - note2_loss: 0.2995 - learning_rate: 2.5000e-04
+Epoch 38/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8250 - effect2_loss: 0.4148 - loss: 2.2434 - note1_loss: 0.6968 - note2_loss: 0.3068 - learning_rate: 2.5000e-04
+Epoch 39/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 290ms/step - effect1_loss: 0.8249 - effect2_loss: 0.4129 - loss: 2.2369 - note1_loss: 0.6973 - note2_loss: 0.3018 - learning_rate: 2.5000e-04
+Epoch 40/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 290ms/step - effect1_loss: 0.8234 - effect2_loss: 0.4122 - loss: 2.2326 - note1_loss: 0.6937 - note2_loss: 0.3032 - learning_rate: 2.5000e-04
+Epoch 41/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.8339 - effect2_loss: 0.4159 - loss: 2.3158 - note1_loss: 0.7559 - note2_loss: 0.3101 - learning_rate: 2.5000e-04
+Epoch 42/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8172 - effect2_loss: 0.4095 - loss: 2.2023 - note1_loss: 0.6769 - note2_loss: 0.2988 - learning_rate: 2.5000e-04
+Epoch 43/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8202 - effect2_loss: 0.4069 - loss: 2.2224 - note1_loss: 0.6956 - note2_loss: 0.2997 - learning_rate: 2.5000e-04
+Epoch 44/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8144 - effect2_loss: 0.4019 - loss: 2.1768 - note1_loss: 0.6691 - note2_loss: 0.2913 - learning_rate: 2.5000e-04
+Epoch 45/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8132 - effect2_loss: 0.4008 - loss: 2.1638 - note1_loss: 0.6622 - note2_loss: 0.2876 - learning_rate: 2.5000e-04
+Epoch 46/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 290ms/step - effect1_loss: 0.8134 - effect2_loss: 0.4067 - loss: 2.1770 - note1_loss: 0.6642 - note2_loss: 0.2926 - learning_rate: 2.5000e-04
+Epoch 47/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 290ms/step - effect1_loss: 0.8143 - effect2_loss: 0.4062 - loss: 2.1764 - note1_loss: 0.6630 - note2_loss: 0.2930 - learning_rate: 2.5000e-04
+Epoch 48/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.8153 - effect2_loss: 0.4034 - loss: 2.1752 - note1_loss: 0.6655 - note2_loss: 0.2910 - learning_rate: 2.5000e-04
+Epoch 49/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 290ms/step - effect1_loss: 0.8168 - effect2_loss: 0.4032 - loss: 2.1943 - note1_loss: 0.6806 - note2_loss: 0.2937 - learning_rate: 2.5000e-04
+Epoch 50/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.8175 - effect2_loss: 0.4123 - loss: 2.2131 - note1_loss: 0.6772 - note2_loss: 0.3060 - learning_rate: 2.5000e-04
+Epoch 51/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 287ms/step - effect1_loss: 0.8102 - effect2_loss: 0.4027 - loss: 2.1642 - note1_loss: 0.6601 - note2_loss: 0.2913 - learning_rate: 2.5000e-04
+Epoch 52/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8084 - effect2_loss: 0.4035 - loss: 2.1639 - note1_loss: 0.6586 - note2_loss: 0.2934 - learning_rate: 2.5000e-04
+Epoch 53/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8059 - effect2_loss: 0.4023 - loss: 2.1429 - note1_loss: 0.6457 - note2_loss: 0.2891 - learning_rate: 2.5000e-04
+Epoch 54/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 142s 288ms/step - effect1_loss: 0.8081 - effect2_loss: 0.4031 - loss: 2.1493 - note1_loss: 0.6504 - note2_loss: 0.2876 - learning_rate: 2.5000e-04
+Epoch 55/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 142s 289ms/step - effect1_loss: 0.8071 - effect2_loss: 0.3998 - loss: 2.1426 - note1_loss: 0.6488 - note2_loss: 0.2870 - learning_rate: 2.5000e-04
+Epoch 56/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.8049 - effect2_loss: 0.4007 - loss: 2.1366 - note1_loss: 0.6439 - note2_loss: 0.2870 - learning_rate: 2.5000e-04
+Epoch 57/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 142s 290ms/step - effect1_loss: 0.8055 - effect2_loss: 0.3988 - loss: 2.1330 - note1_loss: 0.6444 - note2_loss: 0.2843 - learning_rate: 2.5000e-04
+Epoch 58/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.8071 - effect2_loss: 0.4027 - loss: 2.1529 - note1_loss: 0.6508 - note2_loss: 0.2923 - learning_rate: 2.5000e-04
+Epoch 59/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 290ms/step - effect1_loss: 0.8069 - effect2_loss: 0.3990 - loss: 2.1374 - note1_loss: 0.6464 - note2_loss: 0.2850 - learning_rate: 2.5000e-04
+Epoch 60/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.8040 - effect2_loss: 0.4015 - loss: 2.1303 - note1_loss: 0.6383 - note2_loss: 0.2865 - learning_rate: 2.5000e-04
+Epoch 61/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 142s 288ms/step - effect1_loss: 0.8020 - effect2_loss: 0.3994 - loss: 2.1262 - note1_loss: 0.6403 - note2_loss: 0.2845 - learning_rate: 2.5000e-04
+Epoch 62/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 142s 288ms/step - effect1_loss: 0.8076 - effect2_loss: 0.3944 - loss: 2.1317 - note1_loss: 0.6483 - note2_loss: 0.2814 - learning_rate: 2.5000e-04
+Epoch 63/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.8020 - effect2_loss: 0.3977 - loss: 2.1135 - note1_loss: 0.6316 - note2_loss: 0.2823 - learning_rate: 2.5000e-04
+Epoch 64/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 141s 287ms/step - effect1_loss: 0.8057 - effect2_loss: 0.4015 - loss: 2.1378 - note1_loss: 0.6431 - note2_loss: 0.2875 - learning_rate: 2.5000e-04
+Epoch 65/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 287ms/step - effect1_loss: 0.7989 - effect2_loss: 0.3918 - loss: 2.0872 - note1_loss: 0.6222 - note2_loss: 0.2743 - learning_rate: 2.5000e-04
+Epoch 66/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8007 - effect2_loss: 0.4007 - loss: 2.1196 - note1_loss: 0.6327 - note2_loss: 0.2855 - learning_rate: 2.5000e-04
+Epoch 67/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 142s 289ms/step - effect1_loss: 0.7996 - effect2_loss: 0.3905 - loss: 2.0841 - note1_loss: 0.6193 - note2_loss: 0.2749 - learning_rate: 2.5000e-04
+Epoch 68/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 290ms/step - effect1_loss: 0.8065 - effect2_loss: 0.4029 - loss: 2.1506 - note1_loss: 0.6513 - note2_loss: 0.2899 - learning_rate: 2.5000e-04
+Epoch 69/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.8001 - effect2_loss: 0.3943 - loss: 2.0988 - note1_loss: 0.6255 - note2_loss: 0.2790 - learning_rate: 2.5000e-04
+Epoch 70/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7993 - effect2_loss: 0.4002 - loss: 2.1049 - note1_loss: 0.6238 - note2_loss: 0.2816 - learning_rate: 2.5000e-04
+Epoch 71/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 142s 291ms/step - effect1_loss: 0.7986 - effect2_loss: 0.3946 - loss: 2.0929 - note1_loss: 0.6217 - note2_loss: 0.2779 - learning_rate: 2.5000e-04
+Epoch 72/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 142s 291ms/step - effect1_loss: 0.7971 - effect2_loss: 0.3967 - loss: 2.0911 - note1_loss: 0.6178 - note2_loss: 0.2796 - learning_rate: 2.5000e-04
+Epoch 73/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7950 - effect2_loss: 0.3871 - loss: 2.0701 - note1_loss: 0.6172 - note2_loss: 0.2707 - learning_rate: 2.5000e-04
+Epoch 74/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 290ms/step - effect1_loss: 0.7955 - effect2_loss: 0.3891 - loss: 2.0695 - note1_loss: 0.6138 - note2_loss: 0.2711 - learning_rate: 2.5000e-04
+Epoch 75/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 290ms/step - effect1_loss: 0.7968 - effect2_loss: 0.3923 - loss: 2.0883 - note1_loss: 0.6235 - note2_loss: 0.2757 - learning_rate: 2.5000e-04
+Epoch 76/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 292ms/step - effect1_loss: 0.7989 - effect2_loss: 0.3961 - loss: 2.0992 - note1_loss: 0.6234 - note2_loss: 0.2807 - learning_rate: 2.5000e-04
+Epoch 77/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 289ms/step - effect1_loss: 0.7981 - effect2_loss: 0.3966 - loss: 2.0963 - note1_loss: 0.6208 - note2_loss: 0.2809 - learning_rate: 2.5000e-04
+Epoch 78/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 99s 288ms/step - effect1_loss: 0.8051 - effect2_loss: 0.4017 - loss: 2.1477 - note1_loss: 0.6481 - note2_loss: 0.2928 - learning_rate: 2.5000e-04
+Epoch 79/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.8004 - effect2_loss: 0.3970 - loss: 2.1042 - note1_loss: 0.6262 - note2_loss: 0.2806 - learning_rate: 2.5000e-04
+Epoch 80/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 292ms/step - effect1_loss: 0.7957 - effect2_loss: 0.3888 - loss: 2.0778 - note1_loss: 0.6182 - note2_loss: 0.2751 - learning_rate: 2.5000e-04
+Epoch 81/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 101s 293ms/step - effect1_loss: 0.7945 - effect2_loss: 0.3935 - loss: 2.0795 - note1_loss: 0.6134 - note2_loss: 0.2781 - learning_rate: 2.5000e-04
+Epoch 82/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 101s 293ms/step - effect1_loss: 0.7956 - effect2_loss: 0.3951 - loss: 2.0827 - note1_loss: 0.6160 - note2_loss: 0.2760 - learning_rate: 2.5000e-04
+Epoch 83/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7959 - effect2_loss: 0.3900 - loss: 2.0865 - note1_loss: 0.6246 - note2_loss: 0.2760 - learning_rate: 2.5000e-04
+Epoch 84/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 292ms/step - effect1_loss: 0.7948 - effect2_loss: 0.3906 - loss: 2.0756 - note1_loss: 0.6157 - note2_loss: 0.2744 - learning_rate: 2.5000e-04
+Epoch 85/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 101s 294ms/step - effect1_loss: 0.7910 - effect2_loss: 0.3905 - loss: 2.0624 - note1_loss: 0.6074 - note2_loss: 0.2735 - learning_rate: 2.5000e-04
+Epoch 86/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 101s 293ms/step - effect1_loss: 0.7937 - effect2_loss: 0.3889 - loss: 2.0643 - note1_loss: 0.6104 - note2_loss: 0.2713 - learning_rate: 2.5000e-04
+Epoch 87/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 101s 293ms/step - effect1_loss: 0.7902 - effect2_loss: 0.3946 - loss: 2.0622 - note1_loss: 0.6033 - note2_loss: 0.2742 - learning_rate: 2.5000e-04
+Epoch 88/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 101s 294ms/step - effect1_loss: 0.7897 - effect2_loss: 0.3907 - loss: 2.0565 - note1_loss: 0.6037 - note2_loss: 0.2725 - learning_rate: 2.5000e-04
+Epoch 89/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 101s 294ms/step - effect1_loss: 0.8009 - effect2_loss: 0.3974 - loss: 2.1123 - note1_loss: 0.6316 - note2_loss: 0.2823 - learning_rate: 2.5000e-04
+Epoch 90/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 101s 295ms/step - effect1_loss: 0.7964 - effect2_loss: 0.3893 - loss: 2.0776 - note1_loss: 0.6173 - note2_loss: 0.2746 - learning_rate: 2.5000e-04
+Epoch 91/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 292ms/step - effect1_loss: 0.7908 - effect2_loss: 0.3927 - loss: 2.0733 - note1_loss: 0.6118 - note2_loss: 0.2780 - learning_rate: 2.5000e-04
+Epoch 92/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7899 - effect2_loss: 0.3855 - loss: 2.0512 - note1_loss: 0.6061 - note2_loss: 0.2697 - learning_rate: 2.5000e-04
+Epoch 93/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 292ms/step - effect1_loss: 0.7858 - effect2_loss: 0.3870 - loss: 2.0357 - note1_loss: 0.5951 - note2_loss: 0.2678 - learning_rate: 2.5000e-04
+Epoch 94/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7890 - effect2_loss: 0.3921 - loss: 2.0596 - note1_loss: 0.6033 - note2_loss: 0.2752 - learning_rate: 2.5000e-04
+Epoch 95/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7922 - effect2_loss: 0.3859 - loss: 2.0562 - note1_loss: 0.6082 - note2_loss: 0.2700 - learning_rate: 2.5000e-04
+Epoch 96/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7890 - effect2_loss: 0.3866 - loss: 2.0466 - note1_loss: 0.6004 - note2_loss: 0.2706 - learning_rate: 2.5000e-04
+Epoch 97/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 292ms/step - effect1_loss: 0.7852 - effect2_loss: 0.3892 - loss: 2.0424 - note1_loss: 0.5972 - note2_loss: 0.2707 - learning_rate: 2.5000e-04
+Epoch 98/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7858 - effect2_loss: 0.3877 - loss: 2.0447 - note1_loss: 0.5999 - note2_loss: 0.2713 - learning_rate: 2.5000e-04
+Epoch 99/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7891 - effect2_loss: 0.3861 - loss: 2.0479 - note1_loss: 0.6032 - note2_loss: 0.2695 - learning_rate: 2.5000e-04
+Epoch 100/100
+343/343 ━━━━━━━━━━━━━━━━━━━━ 100s 291ms/step - effect1_loss: 0.7864 - effect2_loss: 0.3880 - loss: 2.0505 - note1_loss: 0.6042 - note2_loss: 0.2719 - learning_rate: 2.5000e-04
+
+Обучение успешно завершено. Модель сохранена в: models/generate_solo_lstm.keras
